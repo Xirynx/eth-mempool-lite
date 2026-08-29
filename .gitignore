@@ -1,0 +1,7 @@
+/eth-mempool-lite
+*.jsonl
+*.log
+.coverage
+.DS_Store
+.idea/
+.vscode/

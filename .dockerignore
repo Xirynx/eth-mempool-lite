@@ -1,0 +1,6 @@
+.git
+.github
+eth-mempool-lite
+*.jsonl
+*.log
+.coverage
